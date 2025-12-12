@@ -1,0 +1,22 @@
+Package: HermitianFormsR
+Type: Package
+Title: Outils pour Manipuler les Formes Hermitiennes et les Matrices Hermitiennes
+Version: 0.1.0
+Authors@R: person("Miguel","Dongtsague",
+  email="miguelrony88@gmail.com", role = c("aut","cre"))
+Description: Fournit des fonctions pour vérifier, manipuler et appliquer les formes hermitiennes, 
+    incluant le calcul z*Az, les tests d'hermiticité, les tests de positivité, les valeurs propres 
+    des matrices hermitiennes, et des fonctions utilitaires pour la génération et la transformation 
+    de matrices hermitiennes. Ce package est destiné aux étudiants et professionnels utilisant 
+    les mathématiques complexes, l'algèbre linéaire et le traitement du signal.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Imports: 
+    stats,
+    graphics
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
